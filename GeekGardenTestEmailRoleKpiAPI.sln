@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36518.9
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "GeekGardenTestEmailRoleKpiAPI", "GeekGardenTestEmailRoleKpiAPI\GeekGardenTestEmailRoleKpiAPI.csproj", "{743F99C0-CF0F-4C51-8678-A794356A309F}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "GeekGardenTestKPIChart", "GeekGardenTestKPIChart\GeekGardenTestKPIChart.csproj", "{6735B387-1290-4C6B-AF47-34F32BCEACC3}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{743F99C0-CF0F-4C51-8678-A794356A309F}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{743F99C0-CF0F-4C51-8678-A794356A309F}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{743F99C0-CF0F-4C51-8678-A794356A309F}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{743F99C0-CF0F-4C51-8678-A794356A309F}.Release|Any CPU.Build.0 = Release|Any CPU
+		{6735B387-1290-4C6B-AF47-34F32BCEACC3}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{6735B387-1290-4C6B-AF47-34F32BCEACC3}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{6735B387-1290-4C6B-AF47-34F32BCEACC3}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{6735B387-1290-4C6B-AF47-34F32BCEACC3}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {84112082-FC25-470C-9493-23A93935C817}
+	EndGlobalSection
+EndGlobal

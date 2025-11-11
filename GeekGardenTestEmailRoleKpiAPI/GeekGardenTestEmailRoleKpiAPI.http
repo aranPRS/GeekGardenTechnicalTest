@@ -1,0 +1,6 @@
+@GeekGardenTestEmailRoleKpiAPI_HostAddress = http://localhost:5121
+
+GET {{GeekGardenTestEmailRoleKpiAPI_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

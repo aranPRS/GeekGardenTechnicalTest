@@ -1,0 +1,78 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>GeekGarden Notification</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Arial, sans-serif;
+            background-color: #f4f7f9;
+            margin: 0;
+            padding: 0;
+        }
+
+        .email-wrapper {
+            max-width: 600px;
+            margin: 40px auto;
+            background: #ffffff;
+            border-radius: 10px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+            overflow: hidden;
+        }
+
+        .header {
+            background: #0078D7;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+
+        .content {
+            padding: 30px;
+        }
+
+            .content h1 {
+                font-size: 22px;
+                margin-bottom: 10px;
+            }
+
+            .content p {
+                line-height: 1.6;
+                color: #333;
+            }
+
+        .footer {
+            background: #f1f1f1;
+            text-align: center;
+            padding: 15px;
+            font-size: 12px;
+            color: #666;
+        }
+
+        .button {
+            display: inline-block;
+            background: #0078D7;
+            color: white !important;
+            padding: 10px 20px;
+            border-radius: 6px;
+            text-decoration: none;
+            margin-top: 20px;
+        }
+    </style>
+</head>
+<body>
+    <div class="email-wrapper">
+        <div class="header">
+            <h2>GeekGarden Technical Test Case 1 Notification</h2>
+        </div>
+        <div class="content">
+            <h1>Hello, {{Name}}!</h1>
+            {{Message}}
+            <a href="https://geekgarden.id" class="button">Visit Website</a>
+        </div>
+        <div class="footer">
+            &copy; 2025 Fahrel. All rights reserved :D.
+        </div>
+    </div>
+</body>
+</html>

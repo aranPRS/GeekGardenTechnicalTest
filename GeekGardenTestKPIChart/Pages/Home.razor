@@ -1,0 +1,17 @@
+﻿@page "/"
+
+
+<h3 style="text-align:center;">KPI Summary Pie Chart</h3>
+
+@if (summary == null)
+{
+    <p>Loading...</p>
+}
+else if (!summary.Any())
+{
+    <p>No data found.</p>
+}
+else
+{
+    <canvas id="kpiChart" width="400" height="400"></canvas>
+}
